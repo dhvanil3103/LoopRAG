@@ -1,0 +1,5 @@
+google-generativeai
+qdrant-client
+rank-bm25
+python-dotenv
+tiktoken
