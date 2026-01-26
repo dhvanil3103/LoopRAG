@@ -2,3 +2,7 @@
 __pycache__/
 *.pyc
 venv/
+data/
+.DS_Store
+bm25_index.pkl
+test.py
